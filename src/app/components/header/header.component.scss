@@ -1,0 +1,41 @@
+header {
+  background-color: #007bff;
+  color: white;
+  padding: 1rem;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-list li {
+  margin-right: 1.5rem;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+header.toggled {
+  background-color: #0056b3;
+  border-bottom: 4px solid #003f7f;
+  transition: background-color 0.3s ease, border-bottom 0.3s ease;
+  color: white;
+}
+
+header.toggled a {
+  color: #d0e6ff;
+}
+
+header.toggled a:hover {
+  color: #a0c5ff;
+}
